@@ -11,3 +11,8 @@ Konsisten sedikit demi sedikit: latihan rutin 20–30 menit setiap hari lebih ef
 terus belajar teknologi baru
 
 terus belajar framework baru
+
+BELAJAR FRAMEWORK :
+1. React
+2. Rust
+3. Node.js
