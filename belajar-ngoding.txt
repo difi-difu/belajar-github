@@ -7,5 +7,3 @@ Jangan takut error: pesan error bukan tanda gagal, tapi petunjuk bagian mana yan
 Biasakan praktik langsung: jauh lebih cepat paham dengan mengetik kode sendiri daripada cuma menonton tutorial.
 
 Konsisten sedikit demi sedikit: latihan rutin 20–30 menit setiap hari lebih efektif daripada belajar lama tapi jarang.
-
-Simpan progres dengan Git: catat setiap perubahan kecil supaya perkembangan belajarmu selalu rapi dan aman.
