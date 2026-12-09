@@ -7,3 +7,7 @@ Jangan takut error: pesan error bukan tanda gagal, tapi petunjuk bagian mana yan
 Biasakan praktik langsung: jauh lebih cepat paham dengan mengetik kode sendiri daripada cuma menonton tutorial.
 
 Konsisten sedikit demi sedikit: latihan rutin 20–30 menit setiap hari lebih efektif daripada belajar lama tapi jarang.
+
+terus belajar teknologi baru
+
+terus belajar framework baru
