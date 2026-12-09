@@ -37,9 +37,6 @@ git add .
 # 3. Simpan perubahan dengan pesan yang jelas
 git commit -m "Deskripsi perubahan"
 
-# 4. Kirim ke GitHub
-git push
-```
 
 ## 👤 Penulis
 
