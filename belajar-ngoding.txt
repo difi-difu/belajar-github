@@ -1,0 +1,13 @@
+Mulai dari hal kecil: cukup bikin halaman web sederhana dulu, tidak perlu langsung proyek besar.
+
+Pahami logika, bukan hafalan: sintaks selalu bisa dicari ulang, yang penting paham alur kerjanya.
+
+Jangan takut error: pesan error bukan tanda gagal, tapi petunjuk bagian mana yang perlu diperbaiki.
+
+Biasakan praktik langsung: jauh lebih cepat paham dengan mengetik kode sendiri daripada cuma menonton tutorial.
+
+Konsisten sedikit demi sedikit: latihan rutin 20–30 menit setiap hari lebih efektif daripada belajar lama tapi jarang.
+
+terus belajar teknologi baru
+
+terus belajar framework baru
