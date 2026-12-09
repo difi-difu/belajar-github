@@ -14,5 +14,5 @@ terus belajar framework baru
 
 BELAJAR FRAMEWORK :
 1. React
-2. Rust
+2. Laravel
 3. Node.js
