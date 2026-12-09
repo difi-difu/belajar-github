@@ -1,0 +1,2 @@
+KENAPA KITA HARUS BELAJAR GITHUB ?
+Karena kita ingin memahami bagaimana menggunakan git dari dasar yakni dengan belajar github terlebih dahulu sebelum belajar git
